@@ -138,13 +138,7 @@ export function Hero() {
           {t.description}
         </p>
 
-        <Button
-          size="lg"
-          className="w-full sm:w-auto bg-blue-600 hover:bg-blue-700"
-        >
-          {t.cta}
-          <ArrowRight className="ml-2 h-4 w-4" />
-        </Button>
+    
       </div>
 
       {/* Scroll indicator (desktop only) */}
